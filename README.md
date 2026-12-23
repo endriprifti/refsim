@@ -1,5 +1,7 @@
 # Referendum Design Simulator (`refsim`), version 1.1.5
 
+Written by Endri Prifti
+
 The reusable tool of *Engineering Albania's Referendum Law: A Design Guide*, Section VI. It computes, for any validity rule, referendum type, calendar and verification rule, the four criteria of Section I: C1 and C1′ (false invalidation and false validation), C2 (status-quo capture), C3 (contamination), C4 (accessibility) and C4′ (false admission). It does so with the equilibrium model of Sections III–V, under data that a drafter can update.
 
 Every number in Sections III–V that the simulator recomputes is pinned by a regression test (`tests/`, 111 tests). Where the simulator differs from the printed text, the reason is a modelling decision of the book (D10 exact ρ; D11 adult drift rate and 2025-basis municipal proxies); `docs/ASSUMPTIONS.md` lists every such case.
