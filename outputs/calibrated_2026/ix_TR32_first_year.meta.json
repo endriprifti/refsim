@@ -1,6 +1,6 @@
 {
  "file": "ix_TR32_first_year.csv",
- "scenario": "/tmp/claude-0/-home-claude/a8790f95-803f-59a7-a7df-a53aee260fd5/scratchpad/s73/refsim/config/calibrated_2026.yaml",
+ "scenario": "/config/calibrated_2026.yaml",
  "data_vintage": "2025 register; calibration 2026-10-13",
  "run_time": "2026-10-24T00:40:59",
  "note": "TR32: T1, valid list; statutory maximum stage times (KQZ 13 weeks, cure 7 weeks with probability 1/2, Court 9 weeks, decree 5 weeks); a decree issued before entry into force keeps the old law throughout (TS0, Part IX validity, no mooting rule; Neni 61(2)); otherwise Neni 18 (TS9) from clearance with Law B's substance mooting rule, and Part IX's validity rule (V3 at 1/3 of E_full or E_dom) if polling falls within 52 weeks of entry into force (Pv61); with the option, initiators ask for the first lawful week a year after entry into force (Neni 61(3)). Verification R0 if the KQZ decides before entry into force, else R3 (false rejection at the baseline list). C4 = (1 - false rejection) x Pr_dec under a substance rule, x max(0, Pr_dec - Pr_change) against an opposed majority without one. Validity at the calibrated centre (resident turnout t0 = 0.638). Entry-into-force dates are hypothetical. Regular terms (lambda_ee = 0).",
