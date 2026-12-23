@@ -79,4 +79,4 @@ Start with `docs/MANUAL.md`, section 6 ("How to read regime maps"). The headline
 
 The code is released under the MIT licence (`LICENSE`). The files in `data/` reproduce published figures of the Central Election Commission (KQZ), OSCE/ODIHR and INSTAT and keep their sources' terms: INSTAT's official statistics may be reused with the citation "Burimi: INSTAT" and not for commercial gain; OSCE/ODIHR texts may be used for educational purposes with credit; the KQZ publishes no reuse terms, so its figures are reproduced with their source.
 
-Cite as: Prifti, E. (2026), *Referendum Design Simulator (refsim)*, version 1.1.5 [software], companion to *Engineering Albania's Referendum Law: A Design Guide*. Each release is archived on Zenodo, which assigns it a DOI; the DOI is shown on the Zenodo record linked from this repository. `CITATION.cff` holds the reference, and GitHub shows it under "Cite this repository".
+Cite as: Prifti, E. (2026), *Referendum Design Simulator (refsim)*, version 1.1.5 [software], companion to *Engineering Albania's Referendum Law: A Design Guide*.
