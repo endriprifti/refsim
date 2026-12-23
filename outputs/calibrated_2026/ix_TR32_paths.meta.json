@@ -1,6 +1,6 @@
 {
  "file": "ix_TR32_paths.csv",
- "scenario": "/tmp/claude-0/-home-claude/a8790f95-803f-59a7-a7df-a53aee260fd5/scratchpad/s73/refsim/config/calibrated_2026.yaml",
+ "scenario": "/config/calibrated_2026.yaml",
  "data_vintage": "2025 register; calibration 2026-10-13",
  "run_time": "2026-10-24T00:40:59",
  "note": "TR32: every path (cure branch) with its dates and regime",
